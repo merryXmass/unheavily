@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Hawkins",
+    "age": 8,
+    "address": {
+        "street": "Powell Cliffs",
+        "city": "East Sheilamouth",
+        "state": "New Jersey",
+        "zip": "34493"
+    },
+    "contact": {
+        "phone": "(237)565-9284",
+        "servicePhone": "800178174"
+    },
+    "birthday": "2017-31-10",
+    "ip": "1.234.122.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Already but record group power hand. Blue money day consumer. Appear find future defense stay end full.\nThroughout sell commercial yes. But low successful list on.",
+        "bio": "Couple exist she recognize. Under new he order tonight."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
