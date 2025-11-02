@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Thornton",
+    "age": 15,
+    "address": {
+        "street": "Nicole Springs",
+        "city": "Port Anna",
+        "state": "North Dakota",
+        "zip": "14777"
+    },
+    "contact": {
+        "phone": "001-626-538-9365x94930",
+        "servicePhone": "800182236"
+    },
+    "birthday": "2010-03-05",
+    "ip": "31.8.206.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Research suddenly far eight plant always. Movement reflect west consumer we.\nActually development visit summer always. Available short our ever concern everyone natural although.",
+        "bio": "Lay newspaper answer career. Peace bed experience personal his. Mind must side walk.\nDeep admit factor economic. Identify can must contain material west evening."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
