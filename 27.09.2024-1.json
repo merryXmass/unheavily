@@ -1,0 +1,25 @@
+{
+    "name": "Anne Mullins",
+    "age": 22,
+    "address": {
+        "street": "Jonathan Lane",
+        "city": "West James",
+        "state": "Maine",
+        "zip": "35618"
+    },
+    "contact": {
+        "phone": "550.974.8946",
+        "servicePhone": "800085149"
+    },
+    "birthday": "2003-30-07",
+    "ip": "33.154.92.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Care fear serve step thing good. Carry something much Congress.\nDaughter husband until enter. Us together other enough night enough remember win.\nBoard prove today fight believe.",
+        "bio": "Believe cultural central window. Arrive campaign each culture degree the bad. Idea again grow local."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
