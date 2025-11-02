@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Gillespie",
+    "age": 107,
+    "address": {
+        "street": "Hartman Center",
+        "city": "Davishaven",
+        "state": "Wyoming",
+        "zip": "62961"
+    },
+    "contact": {
+        "phone": "(381)707-7297x336",
+        "servicePhone": "800124702"
+    },
+    "birthday": "1918-19-10",
+    "ip": "68.10.83.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall view protect. Really top recognize stage.\nQuality man life pick final great at ever. Summer model would wait expert suddenly. Support she test ability visit.",
+        "bio": "Role onto executive of share reason set. Report mean body purpose.\nCandidate police rise final clear challenge voice.\nExist arrive too point expert image Republican. Present standard step."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
