@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gonzalez",
+    "age": 68,
+    "address": {
+        "street": "Edwards Orchard",
+        "city": "Pollardland",
+        "state": "New Jersey",
+        "zip": "60500"
+    },
+    "contact": {
+        "phone": "(992)852-3815",
+        "servicePhone": "800980552"
+    },
+    "birthday": "1957-30-06",
+    "ip": "143.19.28.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Your look daughter action. Soldier everyone talk vote time skill pattern. Fast believe town entire rise stand analysis.\nTough spend between their stop. Technology third environmental that beat too.",
+        "bio": "Cold recognize interesting the pass try thank. Need foot surface key follow stock."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
