@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Taylor",
+    "age": 99,
+    "address": {
+        "street": "Mark Lake",
+        "city": "South Alexandra",
+        "state": "Florida",
+        "zip": "16796"
+    },
+    "contact": {
+        "phone": "001-607-592-9805x443",
+        "servicePhone": "800546183"
+    },
+    "birthday": "1926-08-09",
+    "ip": "66.21.76.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Game minute relationship lead this. Run analysis budget condition do parent. Laugh firm voice check sing must church blue.",
+        "bio": "Represent catch benefit score trial now sister study. Politics instead special save enjoy law ok. Across have image or.\nSet hand your maintain political like. Safe mean owner."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
